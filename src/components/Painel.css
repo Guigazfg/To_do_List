@@ -1,0 +1,175 @@
+/* Fundo geral */
+body {
+  background-color: #a9c08c; /* verde suave */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Container principal */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+/* Caixa principal */
+.painel {
+  background-color: #f4f4f4;
+  border: 3px solid #222;
+  padding: 20px;
+  width: 500px;
+  box-shadow: 6px 6px 0px #c98f5c;
+}
+
+/* Título estilo banner */
+.titulo {
+  background-color: #d4a373;
+  border: 3px solid #222;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 26px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  box-shadow: 4px 4px 0px #222;
+}
+
+/* Área de input */
+.input-area {
+  display: flex;
+  gap: 10px;
+}
+
+/* Input */
+.input-area input {
+  flex: 1;
+  padding: 8px;
+  border: 2px solid #222;
+  outline: none;
+}
+
+/* Botão */
+.input-area button {
+  background-color: #d4a373;
+  border: 2px solid #222;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 2px 2px 0px #222;
+  transition: 0.2s;
+}
+
+.input-area button:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #222;
+}
+
+/* Lista de tarefas */
+.lista {
+  margin-top: 20px;
+}
+
+/* Item da lista */
+.tarefa {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+/* Checkbox estilizado */
+.tarefa input[type='checkbox'] {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+/* Texto da tarefa */
+.tarefa span {
+  background-color: #eaeaea;
+  border: 2px solid #222;
+  padding: 6px;
+  flex: 1;
+  box-shadow: 3px 3px 0px #c98f5c;
+}
+
+.delete {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.delete img {
+  padding: 10px;
+  margin-top: 5px;
+  width: 25px;
+  height: 25px;
+}
+
+.checkbox-container {
+  cursor: pointer;
+}
+
+.checkbox-container input {
+  display: none;
+}
+
+.checkmark {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  display: inline-block;
+  position: relative;
+  margin: 10px;
+}
+
+/* check (linha desenhando) */
+.checkmark::after {
+  content: '';
+  position: absolute;
+  left: 13px;
+  top: 7px;
+  width: 6px;
+  height: 12px;
+  border: solid #22c55e;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+
+  /* animação */
+  opacity: 0;
+  transition: 0.2s ease;
+}
+
+/* quando marcado */
+.checkbox-container input:checked + .checkmark {
+  border-color: #22c55e;
+}
+
+.checkbox-container input:checked + .checkmark::after {
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .checkbox-container {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .checkmark {
+    width: 26px;
+    height: 26px;
+    border-radius: 6px;
+  }
+
+  .checkmark::after {
+    left: 13px;
+    top: 7px;
+    width: 10px;
+    height: 16px;
+  }
+  .delete img {
+    padding: 10px;
+    margin-top: 5px;
+    width: 25px;
+    height: 25px;
+  }
+}
